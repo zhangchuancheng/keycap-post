@@ -1,0 +1,204 @@
+.arcadePanel{width:29.2em;padding:1.95em 1.88em 1.74em}
+.pastimes{display:grid;gap:.78em;margin-top:1.28em}
+.pastimes button{background:#e7f2eb;padding:.79em .95em;border-radius:.97em;display:grid;grid-template-columns:5.56em auto 1.4em;justify-content:stretch;color:var(--city);gap:1.11em;text-align:left}
+.pastimes .stampEdge{transform:rotate(-3.1deg);box-shadow:var(--edge)}
+.pastimes button:hover{background:#ffefcc}
+.pastimes button:nth-child(even) .stampEdge{transform:rotate(3deg)}
+.pastimes b{font:400 1.36em var(--title)}
+.pastimes small{display:block;margin-top:.21em;font-weight:750;color:#426076;font-size:.845em;line-height:1.6}
+#boats{font-size:var(--u)}
+#boats .disc{box-shadow:var(--edge)}
+.wharfHeading,.boatTools,.boardingTitle,.pickShip,.shipName,.fleet,.changeRoute,.courseDots,.boardingActions,.raceTop,.raceID,.raceMeter,.speedDevice,.boostLine,.speedNum,.seaMute,.sailPrompt{display:flex;align-items:center}
+.wharfHeading,.boatTools,.raceID,.raceMeter{position:absolute;top:var(--pad);gap:.6em}
+.wharfHeading,.raceID,.raceMeter{left:var(--pad);background:var(--paper);border-radius:2.35em;box-shadow:var(--edge);padding:.36em 1.31em .36em .36em}
+.wharfHeading b{font:400 1.3em var(--title)}
+#boats .wharfHeading .disc,#boats .raceID .disc{background:#127697;color:#fff9ea;box-shadow:none;width:2.36em;height:2.36em}
+.boatTools{right:var(--pad)}
+.boarding{position:absolute;left:6.7%;top:50.4%;transform:translateY(-50%);width:min(23.2em,36vw);font-size:var(--u);padding:1.662em 1.87em 1.83em;animation:none}
+.boardingTitle{justify-content:space-between;color:var(--city)}
+.boardingTitle>span,.personal dt,.boardingTitle .flat{display:flex;gap:.47em;align-items:center}
+.boardingTitle>span{font:900 1.02em Post,var(--font)}
+.boardingTitle>span svg{width:1.3em}
+.boardingTitle .flat{background:#e1edeb;padding:.529em .899em;border-radius:4em;font-size:.87em}
+.boarding h2{font-size:2.44em;color:var(--city);margin:.32em 0 .148em;white-space:nowrap}
+.quaySub{color:#426177;font-weight:800;font-size:.903em}
+.boarding p{font-size:.939em;line-height:1.65;min-height:3.22em}
+.personal{display:grid;grid-template-columns:1fr auto;gap:.643em .5em;border-block:2px dashed #dfd7bd;margin:1.03em 0;padding:.96em .08em;font-weight:800;font-size:.926em}
+.personal dt svg{width:1.3em;color:#15868b}
+.personal dt:first-of-type svg{color:#d97e23}
+.personal dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.changeRoute{justify-content:space-between;margin-bottom:1.185em}
+.courseDots{gap:.494em}
+.courseDots i{display:block;width:.622em;height:.622em;background:#d1e1df;border-radius:50%}
+.courseDots .won{background:#58b4a3}
+.courseDots .here{background:#ed5740;width:1.35em;border-radius:1em}
+#boats .changeRoute .disc{background:#e1edec;box-shadow:none;width:2.25em;height:2.25em}
+.boardingActions{gap:.66em;justify-content:space-between}
+.boardingActions button{font-size:.97em;white-space:nowrap;padding:.78em 1.03em}
+.boardingActions .primary{flex:1;font-size:1.07em}
+.boardingActions .pill{background:#daeee9;color:#18676b}
+.pickShip{position:absolute;left:67%;bottom:9.728%;transform:translateX(-50%);background:#123454e8;color:#fff7e5;display:grid;justify-items:center;padding:1em 1.43em 1.16em;gap:.94em;border-radius:1.21em;box-shadow:0 .215em #123452}
+.shipName{gap:.74em}
+.shipName svg{width:1.43em;color:var(--boat)}
+.shipName b{font:400 1.486em var(--title)}
+.shipName small{color:#acd1e6;font-weight:950}
+.fleet{gap:.571em}
+.fleet button{border-radius:.77em;background:#ffffff24;width:2.58em;height:2.631em;box-shadow:0 .147em #061f38}
+.fleet button[aria-pressed=true]{background:#ffffff47;outline:.171em solid #ffda70;outline-offset:.091em}
+.fleet button i{position:relative;display:block;width:1.339em;height:1.854em;background:linear-gradient(90deg,var(--coat) 47%,var(--hull) 47% 53%,var(--coat) 53%);border:.099em solid var(--hull);border-radius:.55em .55em .77em .77em;box-shadow:inset 0 -.35em var(--coat),0 .191em var(--hull)}
+.fleet button i::after{position:absolute;content:"";display:block;width:.43em;height:.63em;left:50%;top:.2em;transform:translateX(-50%);border-radius:.211em;background:var(--mark);border:.102em solid var(--hull)}
+.fleet button i::before{position:absolute;content:"";bottom:.111em;inset-inline:.036em;height:.774em;background:var(--coat);border-top:.147em solid var(--mark);border-radius:0 0 .68em .68em}
+
+.raceID{min-width:9.578em}
+.raceID span{display:grid;gap:.09em}
+.raceID b{font:400 1.161em/1.1 var(--title);white-space:nowrap}
+.raceID small{font-weight:850;color:#43637b;font-size:.72em}
+.raceMeter{left:50%;transform:translateX(-50%);padding:.57em 1.32em;gap:.56em;white-space:nowrap}
+.raceMeter svg{width:1.49em;color:#ee4e3e}
+.raceMeter b,.raceMeter span{font:1000 1.21em/1.42 var(--font);font-variant-numeric:tabular-nums}
+.raceMeter #foundText{font-size:1em}
+.raceMeter span{border-left:2px dashed #c6cfc9;padding-left:.72em;margin-left:.221em}
+.navRadar{position:absolute;left:var(--pad);bottom:var(--pad);display:flex;flex-direction:column;align-items:center;gap:.39em}
+#radar{width:calc(var(--u) * 9.2);height:auto;filter:drop-shadow(0 .23em .41em #09224347)}
+.navRadar span,.sailPrompt{background:#0d2e4ada;color:var(--paper);border-radius:1.176em;font-size:.833em;font-weight:850;white-space:nowrap;padding:.441em .99em}
+.sailPrompt{position:absolute;left:50%;transform:translateX(-50%);bottom:4.32%;flex-direction:column;gap:.4em;font-size:1em;padding:.988em 1.59em .893em}
+.dragHint{font-size:.829em;color:#ddf0ed}
+.touchHint{display:none}
+.steerHint kbd{font:1000 .91em Post;min-width:2em;background:#ffe08a;display:inline-block;text-align:center;padding:.09em .41em}
+.speedDevice{position:absolute;bottom:var(--pad);right:var(--pad);flex-direction:column;gap:.76em}
+.boostLine{flex-direction:column-reverse;gap:.48em;background:#0d2f4ee8;color:#fffbeb;padding:.59em .92em .75em;border-radius:1.31em}
+.speedNum{align-items:baseline;gap:.37em}
+.speedNum b{font:1000 1.68em/1.17 Post;font-variant-numeric:tabular-nums}
+.speedNum small{font-size:.86em}
+.fuel{width:5.7em;height:.526em;background:#437699;border-radius:3em;overflow:hidden}
+.fuel i{display:block;background:#6becc3;border-radius:3em;height:100%;transform-origin:left}
+.boost{touch-action:none;display:grid;align-content:center;gap:.08em;width:4.97em;height:4.97em;font-weight:900;border-radius:50%;background:#ffd262;color:#6a3c12;border:.26em solid var(--paper);box-shadow:0 .22em 0 #bf7528,0 .455em .7em #132e5363}
+.boost svg{width:1.741em;height:auto;justify-self:center}
+.accelerating .boost{background:#ff6d42;color:white;transform:translateY(.131em)}
+#seaStick{position:absolute;transform:translate(-50%,-50%);width:100px;height:70px;border-radius:99px;display:grid;place-items:center;background:#11294755;border:2px solid #ffffffad}
+#seaStick i{border-radius:100px;width:28px;height:28px;background:var(--paper)}
+#guideArrow{display:flex;gap:.213em;align-items:center;flex-direction:column;position:absolute;transform:translate(-50%,-50%);filter:drop-shadow(0 .12em .17em #14375e55)}
+#guideArrow i{display:block;width:2.24em;height:2.24em;clip-path:polygon(50% 0,100% 100%,50% 75%,0 100%);background:var(--guide)}
+#guideArrow b{display:block;white-space:nowrap;color:#103255;background:var(--guide);font:1000 .89em/1 Post;border-radius:99px;padding:.47em .74em}
+#guideArrow.direct i{display:none}
+
+.seaHelp{width:30em}
+.seaBook{width:43.18em}
+.seaBook p{color:#4b6a7f}
+.seaTickets{display:grid;grid-template-columns:1fr 1fr;gap:.67em;padding:.2em .11em .4em}
+.seaTicket,.seaCourse{display:flex;align-items:center;justify-content:space-between;gap:.732em}
+.seaTicket{background:#e8f1ea;padding:.38em .88em .38em .5em;border-radius:.897em}
+.seaCourse{justify-content:flex-start;flex:1;text-align:left;padding:.328em;gap:.87em}
+.seaCourse .stampEdge{width:4.98em;transform:rotate(-4deg);flex:none}
+.seaCourse b,.seaCourse small{display:block}
+.seaCourse small{font-weight:850;margin-top:.216em;color:#43637b;font-size:.78em}
+.seaCourse[aria-pressed=true] b{color:#ce422d}
+.seaTicket .readBottle{background:#19886b;color:var(--paper);box-shadow:none}
+.seaTicket .readBottle:disabled{background:#b4c9c9;color:#51737c}
+.ghostToggle{margin-top:1.066em;border-top:2px dashed #cccfbc;border-bottom:0;padding-top:.784em}
+.vial,.finishCard{width:29.83em;text-align:center}
+.vial>.stampEdge{width:10em;transform:rotate(5deg);margin:.86em auto 1.761em;filter:drop-shadow(.1em .2em .16em #2547671d)}
+.vial p{margin:1.49em auto .47em;text-align:left;max-width:20em}
+.medallion{height:4.45em;width:4.45em;display:grid;place-items:center;border-radius:50%;background:#e3ab77;color:#784228;border:.18em solid currentColor;box-shadow:0 .158em currentColor;margin:0 auto 1.124em}
+.medallion.grade2{background:#d2e3ec;color:#426c8a}
+.medallion.grade3{background:#ffdc6e;color:#ad5f14}
+.medallion svg{width:2.67em;height:auto}
+.finishCard h2{color:var(--city)}
+.finishCard strong{display:block;font:1000 3.15em/1.13 Post;color:#133656}
+.bestRace{font-weight:900;color:#a85717}
+.raceSummary{display:flex;justify-content:space-between;gap:.72em;padding:.88em .23em;margin-top:1.61em;border-block:2px dashed #cdccbd;font-size:.869em}
+.finishCard .actions{gap:.77em}
+.finishCard .actions button{font-size:1em;padding-inline:1.14em;white-space:nowrap}
+
+@media(max-width:1010px){
+ .boarding{left:4.1%;top:52.9%;width:34.8vw;font-size:clamp(11.8px,1.47vw,15px);padding:1.42em 1.417em 1.65em}
+ .boarding h2{font-size:2.21em}
+ .boardingActions button{font-size:.92em;padding:.812em .85em}
+ .boardingActions .primary{font-size:.96em}
+ .pickShip{font-size:clamp(12px,1.523vw,16px);bottom:7.21%}
+}
+@media(max-aspect-ratio:955/1000){
+ #boats.inPort{display:flex;flex-direction:column-reverse;gap:1.56vh;align-items:center;justify-content:flex-start;padding-bottom:var(--pad)}
+ .inPort .boarding,.inPort .pickShip{position:static;transform:none;flex:none;margin:0}
+ .boarding{font-size:clamp(13px,min(3.57vw,1.747vh),21px);top:auto;bottom:var(--pad);left:50%;transform:translateX(-50%);width:min(92%,33em);display:grid;grid-template-columns:1fr auto;gap:.342em 1em;padding:1.29em 1.372em 1.45em;align-items:center}
+ .boardingTitle{grid-column:1/-1}
+ .boarding h2{font-size:1.89em;grid-column:1;grid-row:2;margin:.185em 0 0}
+ .quaySub{grid-column:1;grid-row:3;font-size:.86em}
+ .boarding p{display:none}
+ .personal{grid-column:2;grid-row:2/4;display:grid;border:none;margin:0;gap:.335em .786em;font-size:.867em;padding:0}
+ .personal dt{gap:.29em}
+ .personal dt svg{width:1.16em}
+ .changeRoute{grid-column:1/-1;border-top:1px dashed #d4cdb3;padding-top:.59em;margin:.488em 0 .422em}
+ .boardingActions{grid-column:1/-1;gap:.871em;font-size:1.09em}
+ .boardingActions .pill{flex:1}
+ .pickShip{left:50%;font-size:clamp(11px,min(3.15vw,1.636vh),20px);bottom:calc(var(--pad) + min(49.38vw,24.832vh) + 4.41em);padding:.88em 1.338em;gap:.67em;max-width:97%}
+ .fleet{gap:.657em}
+ .fleet button{width:2.63em;height:2.69em}
+ .shipName b{font-size:1.28em}
+ #radar{width:min(25vw,135px)}
+ .speedDevice{font-size:clamp(12px,2.84vw,17px)}
+ .sailPrompt{bottom:25.4%}
+ .steerHint,.dragHint{display:none}
+ .touchHint{display:block}
+ .raceMeter{top:calc(var(--pad) + var(--u) * 3.84)}
+}
+@media(max-width:640px){
+ .wharfHeading b{font-size:1.184em}
+ .seaTickets{grid-template-columns:1fr}
+ .seaTicket{gap:.24em;padding:.25em .57em .25em .32em}
+ .seaCourse .stampEdge{width:4em}
+ .seaBook{padding:1.286em}
+ .seaHelp{padding:1.52em 1.34em}
+ .seaBook p{font-size:.862em}
+ .finishCard{padding:1.649em 1.02em}
+ .finishCard .actions button{font-size:.98em;padding-inline:.88em}
+ .raceSummary{font-size:.769em;gap:.535em}
+ .arcadePanel{padding:1.547em 1.22em}
+ .pastimes button{font-size:.932em;grid-template-columns:4.67em auto 1em;gap:.835em;padding:.74em .769em}
+}
+@media(orientation:portrait) and (max-height:687px){
+ .boarding{padding:.936em 1.101em .986em;gap:.236em .7em}
+ .boarding .changeRoute{margin:.271em 0 .434em;padding-top:.429em}
+ .pickShip{bottom:calc(var(--pad) + 15.76em);font-size:clamp(10.5px,2.8vw,12px);padding:.726em 1em .721em}
+ .fleet{gap:.58em}
+ .personal{font-size:.814em;gap:.27em .572em}
+ .personal dt svg{display:none}
+ .sailPrompt{font-size:.859em}
+}
+@media(orientation:landscape) and (max-height:580px){
+ .boarding{top:55%;width:min(36vw,26em);font-size:clamp(10px,2.94vh,13px);padding:1em 1.39em 1.41em}
+ .boarding p{display:none}
+ .boarding h2{font-size:2.11em;margin:.23em 0 .161em}
+ .changeRoute{margin-bottom:.885em}
+ .personal{padding:.779em .04em;margin:.82em 0;gap:.46em .39em}
+ .pickShip{bottom:4.15%;font-size:clamp(9.7px,2.6vh,14px);gap:.48em;padding:.676em 1.25em .79em}
+ .shipName b{font-size:1.22em}
+ .raceID{min-width:0;font-size:.86em}
+ .raceID small{display:none}
+ .raceMeter{font-size:.943em}
+ #radar{width:min(26vh,115px)}
+ .navRadar span{font-size:.732em}
+ .speedDevice{font-size:.91em;gap:.54em}
+ .sailPrompt{font-size:.824em;bottom:3.34%}
+ .steerHint,.dragHint{display:none}
+ .touchHint{display:block}
+ .boostLine{gap:.22em;padding:.39em .75em .46em}
+ .boost{width:4.31em;height:4.31em}
+ .finishCard{padding:1.08em 1.31em;display:grid;gap:.32em .65em;grid-template-columns:4.58em auto}
+ .finishCard p,.finishCard h2{text-align:left;margin:0;grid-column:2}
+ .medallion{grid-row:1/3;grid-column:1;margin:0}
+ .finishCard strong,.bestRace,.finishCard .actions,.finishCard .raceSummary,.finishCard .footBtn{grid-column:1/-1}
+ .finishCard strong{font-size:2.5em}
+ .finishCard .raceSummary,.finishCard .actions{margin-top:.64em}
+}
+@media(max-width:600px) and (orientation:landscape){
+ .raceID b{display:none}
+ .raceID{padding-right:.36em;gap:0}
+ .raceMeter{font-size:.832em}
+ .boarding{left:2.56%;width:41vw}
+ .boardingActions{gap:.5em}
+ .boardingActions button{padding-inline:.72em}
+ .fleet button{width:2.29em;height:2.36em}
+ .fleet{gap:.42em}
+ .boatTools{gap:.38em}
+}

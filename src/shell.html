@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#57c8cf">
+<title>键盘上的小世界 · 键帽邮局</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect fill='%23ed4c39' width='64' height='64' rx='19'/%3E%3Cpath fill='%23fffae9' d='M8 16h48v32H8z'/%3E%3Cpath d='M9 17l23 19 23-19' fill='none' stroke='%23ed4c39' stroke-width='5'/%3E%3C/svg%3E">
+<!--STYLE-->
+<!--PANELS-->
+</head>
+<body>
+<main id="app" class="loading">
+  <canvas id="view" aria-label="键帽小岛，按字母或数字、点按键帽移动"></canvas>
+  <section id="title" class="layer" hidden>
+    <div class="welcome">
+      <div class="wordmark">
+        <div class="slogan"><i></i>键盘上的小世界<i></i></div>
+        <h1 data-ink="键帽邮局">键帽邮局</h1>
+        <div class="latin">Keycap Post</div>
+      </div>
+      <div class="mainMenu">
+        <button class="primary enterGame" data-action="start"><span>出发送信</span><kbd>Enter</kbd></button>
+        <div class="menuLinks"><button class="albumLink" data-action="atlas">航线册</button><button class="albumLink" data-action="arcade">游乐场</button></div>
+      </div>
+    </div>
+  </section>
+  <section id="hud" class="layer" hidden>
+    <div class="location"></div>
+    <div class="route"></div>
+    <div id="choices" role="group" aria-label="可以落脚的键"></div>
+    <div id="keyTip" role="tooltip" hidden></div>
+    <div id="notice" aria-live="polite"></div>
+    <div class="steps"></div>
+    <div class="playTools"></div>
+  </section>
+  <nav class="tools" aria-label="游戏工具"></nav>
+  <dialog id="float" aria-labelledby="titleBar"></dialog>
+  <section id="sailTools" class="layer" hidden></section>
+  <section id="photoTools" class="layer" hidden></section>
+  <section id="visit" class="layer" hidden aria-label="拜访住户"></section>
+  <section id="jam" class="layer" hidden></section>
+  <section id="echo" class="layer" aria-label="回声试轴铺" hidden></section>
+  <section id="desk" class="layer" hidden></section>
+  <section id="workshop" class="layer" hidden></section>
+  <section id="boats" class="layer" hidden></section>
+  <input id="importFile" type="file" accept=".json,application/json" hidden>
+  <div id="splash" class="layer">
+    <div class="splashMark"><svg viewBox="0 0 64 48" width="56" aria-hidden="true"><rect width="60" height="44" x="2" y="2" fill="#fffbee" rx="8"/><path stroke="#eb543a" stroke-width="5" d="M5 7 32 27 59 7" fill="none"/></svg></div>
+    <strong>小岛开门中</strong>
+  </div>
+  <div id="toast" role="status" hidden></div>
+</main>
+<noscript>请在浏览器里启用 JavaScript 来玩《键帽邮局》。</noscript>
+<!--LICENSES-->
+<!--BUNDLE-->
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>八岛来信 · 键帽邮局</title>
+<!--CSS-->
+</head>
+<body>
+<header>
+  <div class="heading"><div class="mark">@@wings@@</div><h1>八岛来信</h1><span>KEYCAP POST</span></div>
+  <a href="../../键盘上的小世界.html" title="打开离线游戏">去送信 @@next@@</a>
+</header>
+<main>
+  <section class="letter" aria-label="岛上寄来的照片和回信">
+    <div class="photograph">
+      <button id="zoom" title="放大照片 · 空格" aria-label="放大照片"><img id="cover" draggable="false" width="3840" height="2160" alt=""><i>@@screen@@</i></button>
+      <div class="under">
+        <div class="where"><b id="place"></b><small id="english"></small></div>
+        <a class="save" id="save" download>@@download@@ 保存 4K 壁纸</a>
+      </div>
+    </div>
+    <article aria-live="polite" aria-atomic="true">
+      <div class="headnote"><b id="number"></b><span></span><i>航空邮简</i></div>
+      <h2 id="caption"></h2>
+      <p id="lineOne"></p>
+      <p id="lineTwo"></p>
+      <div class="signed"><span id="job"></span><b id="name"></b></div>
+    </article>
+  </section>
+  <nav aria-label="用邮票换一封信">
+    <button class="circle" data-move="-1" title="上一封 · ←" aria-label="上一封">@@prev@@</button>
+    <div id="stamps"><!--PAPERS--></div>
+    <button class="circle" data-move="1" title="下一封 · →" aria-label="下一封">@@next@@</button>
+  </nav>
+</main>
+<dialog aria-label="全幅照片">
+  <img id="full" draggable="false" width="3840" height="2160" alt="">
+  <div class="float">
+    <button data-move="-1" aria-label="上一张">@@prev@@</button>
+    <b id="legend"></b>
+    <button data-move="1" aria-label="下一张">@@next@@</button>
+    <button id="exit" title="关闭 · Esc" aria-label="关闭">@@cross@@</button>
+  </div>
+</dialog>
+<!--STORY-->
+<!--TYPE-->
+</body>
+</html>

@@ -1,0 +1,158 @@
+/* The two small menu links share a single baseline below the wax-red start button. */
+.menuLinks{display:flex;align-items:center;gap:2.28em}
+.menuLinks .albumLink{font-size:max(1.34em,13px);min-height:2em;gap:.41em}
+.menuLinks .albumLink svg{filter:drop-shadow(0 .12em #173959)}
+#jam{--mix:clamp(10px,min(1.21vw,1.99vh),22px);--night:#102942;--soft:#9fbdce}
+.jamBanner,.jamTools,.tuneTitle,.console,.tempo,.console header,.console footer,.beatControls,.mixActions,.tape,.soundPick,.jamTools #muteCell,#slots,#tuneTown{display:flex;align-items:center}
+.jamBanner,.tuneTitle,.jamTools{position:absolute;gap:.75em;top:var(--pad);font-size:var(--u)}
+.jamBanner,.tuneTitle{padding:.355em .42em;background:var(--paper);color:var(--ink);border-radius:2em;box-shadow:var(--edge)}
+.jamBanner{left:var(--pad);padding-right:1.47em}
+.jamBanner h2{font:400 1.31em/1.07 var(--title);margin:0}
+.jamBanner small{display:block;color:#4a6780;font-weight:800;font-size:.77em;padding-top:.146em;white-space:nowrap}
+.jamBanner .disc{background:#117697;box-shadow:none;color:#fffbed;width:2.46em;height:2.46em}
+.tuneTitle{left:50%;transform:translateX(-50%);gap:.5em}
+.tuneTitle .disc{background:#dcedee;width:2.41em;height:2.41em;box-shadow:none}
+.tuneTitle .disc svg{width:1.26em}
+#tuneTown{gap:.37em;padding:.19em .21em;font-weight:900}
+#tuneTown svg{color:#dc4a38}
+.jamTools{right:var(--pad)}
+#liveNote{position:absolute;top:39%;left:calc(50% - min(65vh,45vw));opacity:0;background:var(--sound);box-shadow:var(--edge);color:var(--night);font:1000 1.09em Post,var(--font);padding:.514em 1.1em;transform:rotate(-8deg);transition:opacity .14s;white-space:nowrap;border-radius:4em;border:3px solid white}
+#liveNote.on{opacity:1}
+.console{position:absolute;pointer-events:auto;bottom:var(--pad);left:50%;transform:translateX(-50%);display:block;width:min(92vw,75em);padding:1.02em 1.5em .669em;color:#fffdf3;border-radius:1.47em;box-shadow:0 .27em 0 #081b2e,0 .44em 1.6em #09223853,inset 0 .15em #5582a6;font:800 var(--mix)/1.17 var(--font);background:linear-gradient(158deg,#244d6b,#162f4c 67%);touch-action:manipulation}
+.console header{justify-content:space-between;gap:.514em;margin-bottom:.771em}
+.console button{color:#fffaf0;border-radius:.672em;min-height:2em}
+.console button:focus-visible{outline-color:var(--sun);outline-offset:.19em}
+.console .flat,.tempo .disc,.mixActions .disc,#slots button{background:#365a77;height:2.41em;font-weight:850;padding:0 .681em}
+.console .disc{width:2.41em;box-shadow:none}
+.console .disc svg{width:1.187em}
+.tape,.beatControls,.mixActions{gap:.511em}
+#slots{padding:.212em;border-radius:.76em;background:var(--night);gap:.14em}
+#slots button{background:none;border-radius:.55em;width:2.075em;height:2.03em;color:#bcd7e4}
+#slots [aria-pressed=true]{background:#ffe9ac;color:#153758}
+.beatControls button{border-radius:4em;min-width:6.496em;font-weight:950;padding:.58em 1.19em;white-space:nowrap}
+#loop{background:#77e6cc;color:#0b453e;box-shadow:0 .156em #289885}
+#arm{background:#ffe3d4;color:#ac352c;box-shadow:0 .156em #e9986b}
+#jam.recording #arm{background:#f7503f;color:#fffcee;box-shadow:0 .156em #b42935}
+#jam.recording #arm svg{animation:pulseRec 1s ease-in-out infinite}
+@keyframes pulseRec{50%{opacity:.37}}
+.tempo{gap:.612em}
+.tempo div{display:grid;place-items:center;line-height:1.06;min-width:2.367em}
+.tempo b{font-size:1.23em;letter-spacing:.027em;color:#ffdf90;font-variant-numeric:tabular-nums}
+.tempo span{font-size:.72em;letter-spacing:.04em;color:var(--soft)}
+.mixActions button:last-child{background:#fff8e4;color:#193755}
+#gridWrap{display:grid;gap:.32em}
+.line{display:flex;gap:.77em}
+.pickBox{width:6.27em;flex:none;display:flex}
+.line .soundPick{color:var(--pigment);gap:.41em;min-height:0;white-space:nowrap}
+.soundPick i{height:.84em;width:.34em;background:currentColor;border-radius:1em}
+.soundPick b{font-size:.91em;border-radius:.44em;background:var(--night);padding:.129em 0;min-width:1.83em;color:#fffbed}
+.beatRow{flex:1;display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:.329em}
+.beatRow button{font:1000 .939em/1.1 Post;letter-spacing:.03em;color:#16304b;min-width:0;min-height:0;height:1.931em;border-radius:.383em;background:#40617b;box-shadow:inset 0 -.153em #0e284047}
+.beatRow button:nth-child(4n+1){background:#527895}
+.beatRow button:nth-child(4n):not(:last-child){margin-right:.26em}
+.beatRow .lit,.beatRow .lit:nth-child(4n+1){background:var(--pigment)}
+.beatRow button.now{box-shadow:inset 0 0 0 .167em #fff8d9,0 0 .745em #ffe0835c;filter:brightness(1.16)}
+.beatRow button:active{transform:translateY(1px)}
+.beatRow button:hover:not(:disabled){transform:none;filter:brightness(1.23)}
+.console footer{justify-content:space-between;font-size:.852em;line-height:1.33;margin-top:.68em;color:#d2e6f3}
+#noteCount{color:#a7c7dc}
+#jam.recording #recordStatus{color:#ffd690}
+.radioLibrary{width:40em}
+.radioLibrary p{font-size:.937em;color:#506c7f}
+.airSongs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.614em}
+.airSongs button{justify-content:flex-start;gap:.91em;padding:.536em .681em;border-radius:.72em;background:#eef2e8}
+.airSongs button:hover{background:#fff0ca}
+.airSongs .stampEdge{display:block;width:5.1em;flex:none;transform:rotate(-3.5deg)}
+.airSongs span+span{text-align:left;display:grid;gap:.175em;color:var(--city)}
+.airSongs small{color:#436275;font-size:.77em}
+.radioHelp{width:34em}
+.radioHelp p{font-weight:650}
+.radioHelp b{color:#116977}
+@media(max-width:1080px){
+  .console{width:94vw}
+  #liveNote{left:4.1vw;top:12%}
+}
+@media(max-width:680px),(max-height:460px){
+ .console{width:96vw;margin-bottom:1px;padding:.865em .93em .72em}
+ .beatControls button{min-width:5.307em;padding:.58em .83em}
+ .mixActions .flat span{display:none}
+ .beatRow{gap:.301em}
+ .line{gap:.32em}
+ .jamBanner h2{font-size:1.14em}
+ .jamBanner small{font-size:.73em}
+ .jamBanner,.tuneTitle,.jamTools{gap:.47em}
+ .tuneTitle .disc{width:2.22em;height:2.22em}
+ .airSongs{gap:.64em}
+ .airSongs button{padding:.593em;gap:.67em}
+ .airSongs .stampEdge{width:4.46em}
+}
+@media(max-width:560px) and (orientation:portrait){
+ #jam{--mix:clamp(11px,min(3.23vw,1.79vh),15px)}
+ .tuneTitle{top:calc(var(--pad) + 4.01em)}
+ .console{padding:1.04em .957em .86em;border-radius:1.43em}
+ .console header{display:grid;grid-template-columns:1fr 1fr;gap:.87em .33em}
+ .tape,.beatControls,.mixActions,.tempo{justify-content:space-between;gap:.15em}
+ .tape,.tempo{padding-right:.6em}
+ .tempo div{display:flex;align-items:baseline;gap:.25em}
+ .tempo b{font-size:1.36em}
+ .tempo span{font-size:.868em}
+ .mixActions .flat span{display:inline}
+ #liveNote{top:calc(var(--pad) + 4.9em);font-size:.915em;left:3vw;padding:.42em .73em}
+ .beatControls button{min-width:4.73em;padding:.588em .53em}
+ .beatControls button svg{width:1.17em}
+ .pickBox{width:5.37em}
+ .beatRow{gap:.281em;grid-template-columns:repeat(8,minmax(0,1fr))}
+ .beatRow button{height:2.47em}
+ .beatRow button:nth-child(4n){margin-right:0}
+ .beatRow button.multi{letter-spacing:-.06em}
+ .console:not(.second) .beatRow button:nth-child(n+9),.console.second .beatRow button:nth-child(-n+8){display:none}
+ #noteCount{display:none}
+ #gridWrap{gap:.452em}
+ .airSongs{grid-template-columns:1fr}
+ .airSongs button{padding:.37em .647em;gap:.86em}
+ .airSongs .stampEdge{width:4em}
+ .radioLibrary{padding:1.298em}
+ .radioLibrary p{font-size:.883em}
+ .radioHelp p{font-size:.963em}
+ .console footer{font-size:.914em;gap:.5em}
+ .console footer .half{display:flex}
+}
+.half{display:none}
+.console footer .half button{font-weight:900;width:2.38em;background:#355676}
+.console .half button[aria-pressed=true]{background:#fadd8b;color:var(--night)}
+@media(max-height:460px) and (orientation:landscape){
+  #jam{--mix:clamp(8px,2.55vh,11px)}
+  .console{max-width:75em;bottom:6px;padding:.64em .95em}
+  .console header{margin-bottom:.47em}
+  .console footer{display:none}
+  #gridWrap{gap:.23em}
+  .beatRow button{height:1.69em}
+  .jamBanner,.tuneTitle,.jamTools{font-size:11px;top:6px}
+  #liveNote{top:27%;font-size:11px}
+  .tempo div{display:flex;gap:.31em;align-items:baseline}
+}
+@media(max-aspect-ratio:1/1) and (min-width:561px){
+  #jam{--mix:clamp(11px,1.77vw,17px)}
+  .tuneTitle{top:calc(var(--pad) + 4.12em)}
+  .console{bottom:5.5vh}
+  .beatRow button{height:2.565em}
+  .beatRow button.multi{letter-spacing:-.07em}
+  .console header{margin-bottom:1.216em}
+}
+@media(max-width:350px) and (orientation:portrait){
+  .mixActions .flat span{display:none}
+  .console{padding:.82em .89em}
+  .console header{gap:.73em .26em}
+  .console footer{font-size:.843em}
+  .beatRow button{height:2.1em}
+  .console .tape .flat{padding:0 .407em}
+}
+
+.stations{display:flex;gap:.38em;margin-top:1.11em}
+.stations button{border-radius:2em;background:#e0efec;padding:.631em 1.17em;font-size:.91em;font-weight:900}
+.stations [aria-pressed=true]{background:#146d84;color:#fffdea}
+.noSong{grid-column:1/-1;display:grid;justify-items:center;text-align:center;background:#f2efde;border-radius:.89em;gap:.73em;padding:2.16em 1.23em}
+.noSong svg{color:#ed5949;width:2.92em}
+.airSongs{max-height:53vh;overflow:auto;padding:.213em .21em .4em;scrollbar-width:thin}
+.airSongs button:focus-visible{outline-offset:-2px}
+@media(max-width:460px){.stations button{padding:.61em .92em}}
