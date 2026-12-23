@@ -4,7 +4,9 @@
 
 你是住在 F 和 G 之间的小邮差。敲响一个相邻的键，就能往前跳一步。搭上鼠标船，去八座键盘小岛，送完 55 封信，看看最后一封究竟要寄给谁。
 
-**[下载离线游戏](https://github.com/zhangchuancheng/keycap-post/raw/refs/heads/main/键盘上的小世界.html)**　·　[45 秒实机短片](https://github.com/zhangchuancheng/keycap-post/raw/refs/heads/main/键帽邮局-实机漫游.mp4)　·　[下载《八岛来信》互动相册](https://github.com/zhangchuancheng/keycap-post/raw/refs/heads/main/docs/八岛壁纸/八岛来信.html)　·　[八张 4K 原图](docs/八岛壁纸/)
+**[离线游戏 · 2.3 MB](键盘上的小世界.html)**　·　[45 秒实机短片](https://github.com/zhangchuancheng/keycap-post/raw/refs/heads/main/键帽邮局-实机漫游.mp4)　·　[互动相册《八岛来信》](docs/八岛壁纸/八岛来信.html)　·　[八张 4K 原图](docs/八岛壁纸/)
+
+> **第一次来？** 点上面的「离线游戏」，在文件页右上角点向下箭头 **Download raw file**，下载后双击 HTML 就能玩。GitHub 可能提示文件太大，无法在线预览，仍然可以下载。相册也用同样的方法保存。
 
 ![海盐湾的早晨，邮差站在键帽上，鼠标船靠了岸](docs/海盐湾.jpg)
 
@@ -57,6 +59,8 @@
 - 中文输入法拦截按键时，可以切到英文输入，或直接点击键帽。拍照只保存游戏画面，电台只录入你在游戏中敲出的音符。
 
 ## 八岛来信
+
+[![八座岛上的邮差和邻居，从海盐湾到银霜屿](docs/八岛风景.jpg)](docs/八岛壁纸/)
 
 八张壁纸用游戏中的角色和场景重新摆拍，以 3840 × 2160 渲染。相册已内嵌八张原图和八封短信。点邮票或按方向键翻页，点击画面看大图。「去送信」按钮使用仓库里的相对路径，单独下载相册时可另行下载游戏。
 
