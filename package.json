@@ -7,8 +7,12 @@
   "scripts": {
     "build": "node tools/build.mjs",
     "album": "node tools/album.mjs",
-    "lint": "eslint src tools tests",
-    "test": "node --test tests/*.test.mjs"
+    "lint": "eslint src tools tests optimized",
+    "test": "node --test tests/*.test.mjs",
+    "build:optimized": "node optimized/build.mjs",
+    "album:optimized": "node optimized/album.mjs",
+    "test:optimized": "node --import ./optimized/tests/register.mjs --test tests/*.test.mjs optimized/tests/preview.test.mjs",
+    "pages": "node optimized/build.mjs --baseline && node optimized/build.mjs --check && node optimized/album.mjs --check && node tools/pages.mjs"
   },
   "dependencies": {
     "three": "0.188.0"

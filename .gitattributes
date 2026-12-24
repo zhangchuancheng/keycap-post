@@ -1,6 +1,7 @@
 * text=auto eol=lf
 *.jpg binary
 *.png binary
+*.webp binary
 *.mp4 binary
 /*.html -text linguist-generated=true
 docs/**/*.html -text linguist-generated=true

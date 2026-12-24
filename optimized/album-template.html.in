@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4efe2">
+<title>八岛点灯册 · 键帽邮局</title>
+<!--LICENSE-->
+<style>
+@font-face{font-family:Kuaile;src:url(data:font/woff2;base64,TITLE_FONT) format("woff2");font-display:swap}
+:root{--ink:#133653;--deep:#122f49;--slate:#4e6777;--accent:#d43925;--blue:#176083;--sheet:#fffdf2;--paper:#f4efe2;--face:Kuaile,"Microsoft YaHei",sans-serif;--number:"Courier New",monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background-color:var(--paper);background-image:radial-gradient(#29405612 .72px,transparent .82px);background-size:5px 5px;font:500 16px/1.5 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body:before{content:"";display:block;height:7px;background:repeating-linear-gradient(124deg,#285673 0 28px,#fff8de 28px 44px,#e34e34 44px 72px,#fff8de 72px 88px)}
+main{width:min(1260px,94vw);margin:0 auto;padding-bottom:32px}
+header,header>a,.branding,.arrows,footer,.modes,nav,.sub,.code{display:flex;align-items:center}
+header{padding:26px 0 22px;justify-content:space-between}
+.branding{gap:17px}
+.emblem{width:64px;transform:rotate(-9deg);filter:drop-shadow(2px 3px 0 #23446423)}
+h1,h2,p{margin:0}
+h1{font:400 clamp(28px,3.8vw,52px)/1.07 var(--face);letter-spacing:.034em}
+.by{font:bold 12px/1.3 var(--number);letter-spacing:.16em;color:var(--slate);margin-top:7px}
+button,a{color:inherit;font:inherit;text-decoration:none;cursor:pointer;border:0;background:none;border-radius:6px;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:3px solid #e85634;outline-offset:5px}
+header>a{gap:13px;background:var(--accent);box-shadow:0 4px #952916;color:var(--sheet);border-radius:60px;padding:12px 23px;font-weight:800;font-size:16px}
+header>a svg{width:21px}
+header>a:hover{background:#e64329}
+header>a:active,.arrows button:active{transform:translateY(2px);box-shadow:none}
+.spread{position:relative;background:var(--sheet);display:grid;grid-template-columns:minmax(0,2.6fr) minmax(287px,1fr);padding:14px;border:1px solid #d0c8af;box-shadow:0 2px #e0d6ba,0 5px 0 -1px #fffdf2,0 6px 0 -1px #c5c0ad,0 18px 25px -22px #432d06a1}
+.picture{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.viewer{position:relative;aspect-ratio:16/9;background:#253f62;overflow:hidden;isolation:isolate;--cut:31%}
+.viewer img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none;pointer-events:none}
+#original{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#slider{width:100%;height:100%;margin:0;position:absolute;inset:0;cursor:ew-resize;touch-action:pan-y;opacity:0;z-index:4}
+.line{position:absolute;left:var(--cut);width:2px;top:0;bottom:0;background:#fffdf5;transform:translateX(-50%);box-shadow:1px 0 4px #12264075}
+.knob{position:absolute;width:43px;height:43px;background:#fffdf6;color:#183a54;border-radius:50%;border:1px solid #fffef7;box-shadow:0 2px 8px #07122d63;left:var(--cut);top:76%;transform:translate(-50%,-50%);pointer-events:none;display:grid;place-items:center}
+.knob svg{width:26px}
+#slider:focus-visible~.knob{outline:3px solid #ffbb36;outline-offset:3px}
+.viewer[data-edge] .line,.viewer[data-edge] .knob{display:none}
+.viewer[data-edge]:focus-within{outline:3px solid var(--accent);outline-offset:3px}
+.tag{position:absolute;left:16px;top:14px;font-weight:bold;font-size:13px;letter-spacing:.1em;background:#fff8e7f0;color:#163556;padding:6px 14px;border-radius:50px}
+.tag.after{left:auto;right:16px;background:#18254fe3;color:#ffe4a4}
+.sub{justify-content:space-between;padding:13px 4px 0;color:var(--slate);font-size:14px;gap:6px}
+.modes{gap:4px;flex-shrink:0}
+.modes button{padding:5px 15px;font-size:14px;font-weight:bold;border-radius:22px;color:#254761}
+.modes button:hover{background:#e2edf0}
+.modes button[aria-pressed=true]{color:white;background:var(--ink)}
+.note{border-left:2px dashed #ccbfa4;position:relative;margin:0 0 0 19px;padding:10px clamp(14px,2.1vw,36px);display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.mailing{display:flex;justify-content:space-between;align-items:flex-start;min-height:99px;gap:14px}
+.code{font:bold 14px var(--number);color:var(--accent);gap:4px;align-self:flex-start;flex-wrap:wrap;line-height:1.4;letter-spacing:.085em}
+.code small{display:block;width:100%;font-size:11px;margin:0 0 4px 0;color:var(--slate)}
+.adhesive{position:relative;width:37%;min-width:86px;max-width:119px;flex:none;transform:rotate(5deg);filter:drop-shadow(1px 2px 1.5px #233d532d)}
+.adhesive>.stampArt{display:block;width:100%;border:5px solid #fff;background:#fff}
+.postmark{position:absolute;width:106%;right:43%;top:21%;transform:rotate(-19deg);color:#193d60;opacity:.86}
+.postmark svg{display:block;width:100%}
+.content{padding:9px 0 8px}
+.number{font:700 12px var(--number);letter-spacing:.095em;text-transform:uppercase;color:var(--city)}
+h2{font:400 clamp(30px,3.1vw,45px)/1.29 var(--face);margin-top:2px}
+#message{text-wrap:balance;font:600 clamp(15px,1.32vw,19px)/2.04 "KaiTi","STKaiti","Microsoft YaHei",serif;color:#2f4556;margin-top:9px;background:repeating-linear-gradient(transparent 0 calc(2.04em - 1px),#cad7d3 calc(2.04em - 1px) 2.04em);min-height:4.08em}
+#from{text-align:right;font-size:14px;font-weight:800;margin:13px 0 0;color:var(--city)}
+.arrows{gap:11px;padding-top:12px;border-top:1px solid #d5d8cb}
+#ship{flex:1;font-size:13px;line-height:1.5;color:var(--slate);font-weight:700;letter-spacing:.02em}
+.arrows button{display:grid;place-items:center;background:#e4eceb;box-shadow:0 3px #c0d3d4;width:39px;height:35px;font-size:22px;font-weight:600}
+.arrows button:hover{background:#cddde1}
+nav{gap:clamp(9px,1.45vw,22px);margin:30px 0 21px;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));padding:0 4px}
+nav button{display:block;position:relative;filter:drop-shadow(1px 2px 2px #313c421a);padding:0;border-radius:0;transition:transform .18s}
+nav button span{display:block;padding:7px;background:#fffcf3;mask:radial-gradient(circle at 4px 0,transparent 2px,black 2.3px) top left/8px 100% repeat-x,radial-gradient(circle at 4px 100%,transparent 2px,black 2.3px) bottom left/8px 100% repeat-x,radial-gradient(circle at 0 4px,transparent 2px,black 2.3px) top left/100% 8px repeat-y,radial-gradient(circle at 100% 4px,transparent 2px,black 2.3px) top right/100% 8px repeat-y;mask-composite:intersect}
+nav svg{display:block;width:100%}
+nav button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:3px;transform:translateY(-4px) rotate(-2deg);filter:drop-shadow(2px 5px 3px #4c341529)}
+nav button[aria-pressed=true]:focus-visible{outline:3px solid #112a4a}
+nav button:not([aria-pressed=true]):hover{transform:translateY(-5px) rotate(2deg)}
+footer{border-top:1px solid #9eaaab;color:#536978;justify-content:space-between;gap:17px;font-size:13px;padding:17px 0 3px}
+footer b{white-space:nowrap;letter-spacing:.05em;color:#28496a}
+kbd{font:bold 13px var(--number);color:var(--deep);background:#fffcf3;border:1px solid #d2cbbb;border-bottom:2px solid #b8b9ad;padding:2px 5px;border-radius:4px}
+@media(max-width:1090px){
+.note{padding:6px 12px 5px 21px}
+.mailing{min-height:80px}
+.sub{font-size:12px}
+.modes button{padding:5px 10px;font-size:13px}
+#message{font-size:15px}
+}
+@media(max-width:880px){
+main{width:min(95%,780px)}
+header{padding:20px 0 18px}.emblem{width:48px}.branding{gap:12px}
+.spread{display:block;padding:10px}
+.note{margin:13px 0 0;border:0;border-top:2px dashed #ccbfa4;padding:18px 12px 4px;display:grid;grid-template-columns:1fr minmax(142px,23%);gap:0 12px}
+.mailing{grid-area:1/2;justify-content:flex-end;align-items:flex-start;min-height:0}
+.code{display:none}
+.adhesive{width:88px;margin:2px 7px 0 0}
+.content{grid-area:1/1;padding:0}
+#from{margin:5px 0 11px}
+.arrows{grid-column:1/-1;padding-top:9px}
+nav{margin:24px 0 15px;gap:10px}
+nav button span{padding:5px}
+footer{display:block}footer b{display:block;margin-bottom:7px}
+}
+@media(max-width:620px){
+body:before{height:5px}
+header{padding:17px 2px}
+header>a{gap:5px;padding:9px 13px;font-size:14px;box-shadow:0 3px #952916}
+header>a svg{width:17px}
+h1{font-size:27px}
+.by{font-size:10px;letter-spacing:.08em;margin-top:4px}
+.branding{gap:8px}
+.emblem{width:40px}
+.sub{padding:11px 0 0;font-size:12px}
+.modes{gap:1px}
+.modes button{font-size:12px;padding:5px 9px}
+.knob{width:34px;height:34px}
+.knob svg{width:21px}
+.tag{font-size:11px;top:9px;left:8px;padding:4px 9px}
+.tag.after{right:8px}
+.spread{padding:7px}
+.note{grid-template-columns:1fr minmax(92px,28%);margin-top:9px;padding:15px 6px 6px;gap:0 1px}
+.content{grid-column:1/-1}
+h2{font-size:30px}
+h2,.number{max-width:calc(100% - 110px)}
+.mailing{z-index:1}
+.adhesive{width:63px;min-width:0;margin:0 1px}
+.adhesive>.stampArt{border-width:3px}
+#message{margin-top:26px;font-size:15px;line-height:1.76;min-height:3.52em;background-size:100% 1.76em;background-image:linear-gradient(transparent calc(100% - 1px),#d7dcd2 0)}
+#ship,#from{font-size:13px}
+nav{grid-template-columns:repeat(4,1fr);gap:13px 11px;padding:0 3px}
+.arrows button{width:44px;height:32px}
+footer{font-size:12px;line-height:2.1}
+}
+@media(max-width:370px){.emblem{display:none}.sub{font-size:11px}.modes button{padding:4px 7px}.arrows{padding-top:7px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="branding">
+  <svg class="emblem" viewBox="0 0 72 57" aria-hidden="true"><rect x="3" y="6" width="66" height="46" rx="8" fill="#fffdf2" stroke="#173b57" stroke-width="4"/><path d="M6 47 31 25M66 47 41 25" stroke="#318ab4" stroke-width="3"/><path d="m6 11 26 21q4 3 8 0l26-21" fill="#ffe9ce" stroke="#173b57" stroke-width="4" stroke-linejoin="round"/><circle cx="36" cy="32" r="10" fill="#d93c2b"/><path d="m36 26 1.9 4.5 4.1 1.5-4.1 1.5L36 38l-1.8-4.5L30 32l4.2-1.5Z" fill="#fff7d8"/></svg>
+  <div><h1>八岛点灯册</h1><div class="by">键帽邮局 &nbsp; / &nbsp; NIGHT MAIL</div></div>
+ </div>
+ <a href="./键帽邮局-优化预览.html">去送信<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+</header>
+<section class="spread" aria-label="八岛风景实机对照">
+  <div class="picture">
+    <div class="viewer">
+      <img id="lamps" alt=""><img id="original" alt="">
+      <span class="tag before">原景</span><span class="tag after">灯会</span>
+      <input type="range" min="0" max="100" value="29" id="slider" aria-label="原景在画面中的占比" aria-describedby="tip">
+      <div class="line"></div>
+      <div class="knob"><svg viewBox="0 0 36 22" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 4-7 7 7 7m12-14 7 7-7 7"/></svg></div>
+    </div>
+    <div class="sub">
+      <p id="tip">左右拖动，看灯亮起来</p>
+      <div class="modes" aria-label="显示方式"><button data-cut="100">原景</button><button data-cut="29">对照</button><button data-cut="0">灯会</button></div>
+    </div>
+  </div>
+  <article class="note">
+    <div class="mailing"><div class="code"><small>VIA AIR MAIL</small><span id="count"></span> / 08</div><div class="adhesive"></div></div>
+    <div class="content" aria-live="polite" aria-atomic="true"><div class="number"></div><h2></h2><p id="message"></p><p id="from"></p></div>
+    <div class="arrows"><div id="ship"></div>
+      <button id="prev" aria-label="上一座岛">←</button><button id="next" aria-label="下一座岛">→</button>
+    </div>
+  </article>
+</section>
+<nav aria-label="选邮票换岛"></nav>
+<footer><b>点邮票换岛，点「去送信」试玩。</b><p>游戏首页用 <kbd>Shift</kbd> + <kbd>L</kbd> 点灯。送信时方向键选位，回车起跳，连按两次 <kbd>/</kbd> 开启引路。</p></footer>
+</main>
+<script>
+const islands=<!--SCENES-->;
+const get=q=>document.querySelector(q);
+const range=get('#slider'),pane=get('.viewer'),modes=[...document.querySelectorAll('[data-cut]')];
+let current=0;
+const tabs=islands.map((island,i)=>{
+  const button=document.createElement('button');
+  button.setAttribute('aria-label','翻到'+island.name);
+  button.innerHTML='<span>'+island.stamp+'</span>';
+  get('nav').append(button);button.onclick=()=>show(i);return button;
+});
+function show(i){
+  current=(i+islands.length)%islands.length;
+  const d=islands[current];
+  get('#lamps').src=d.lamp;get('#original').src=d.day;
+  get('#original').alt=d.name+'的原景';get('#lamps').alt=d.name+'点灯后的夜色';
+  get('#count').textContent='0'+(current+1);
+  get('.note').style.setProperty('--city',d.ink);
+  get('h2').textContent=d.name;get('.number').textContent=d.english;
+  get('#message').textContent=d.line;get('#from').textContent=d.job+' · '+d.sender;
+  get('#ship').textContent='夜渡船  /  '+d.ship;
+  get('.adhesive').innerHTML=d.stamp+d.mark;
+  tabs.forEach((b,n)=>b.setAttribute('aria-pressed',String(n===current)));
+}
+function cut(value){
+  const v=Number(value);
+  range.value=v;pane.style.setProperty('--cut',v+'%');
+  pane.toggleAttribute('data-edge',v===0||v===100);
+  get('.before').hidden=v<17;get('.after').hidden=v>83;
+  range.setAttribute('aria-valuetext','原景 '+v+'%，灯会 '+(100-v)+'%');
+  modes.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===(v===0?2:v===100?0:1))));
+}
+range.addEventListener('input',()=>cut(range.value));
+modes.forEach(button=>button.onclick=()=>cut(button.dataset.cut));
+get('#prev').onclick=()=>show(current-1);
+get('#next').onclick=()=>show(current+1);
+document.addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey||e.target===range)return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1));
+    if(e.target.closest('nav'))tabs[current].focus({preventScroll:true});
+  }
+});
+show(0);cut(range.value);
+</script>
+</body>
+</html>

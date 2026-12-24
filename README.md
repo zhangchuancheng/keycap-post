@@ -4,28 +4,43 @@
 
 你是住在 F 和 G 之间的小邮差。敲响一个相邻的键，就能往前跳一步。搭上鼠标船，去八座键盘小岛，送完 55 封信，看看最后一封究竟要寄给谁。
 
-**[离线游戏 · 2.3 MB](键盘上的小世界.html)**　·　[45 秒实机短片](https://github.com/zhangchuancheng/keycap-post/raw/refs/heads/main/键帽邮局-实机漫游.mp4)　·　[互动相册《八岛来信》](docs/八岛壁纸/八岛来信.html)　·　[八张 4K 原图](docs/八岛壁纸/)
+**[在线玩优化版](https://zhangchuancheng.github.io/keycap-post/)**　·　[在线玩原版](https://zhangchuancheng.github.io/keycap-post/original/)　·　[翻开八岛点灯册](https://zhangchuancheng.github.io/keycap-post/album/)
 
-> **第一次来？** 点上面的「离线游戏」，在文件页右上角点向下箭头 **Download raw file**，下载后双击 HTML 就能玩。GitHub 可能提示文件太大，无法在线预览，仍然可以下载。相册也用同样的方法保存。
+在优化版首页点「点灯」，再按 **→** 去桃汽镇。等一会儿，末班列车会从亮起来的键帽后面经过。
+
+[![点灯后的桃汽镇，列车从邮差身后经过](optimized/frames/pair-1-lamp.webp)](https://zhangchuancheng.github.io/keycap-post/album/)
+
+**离线文件**　[优化版](键帽邮局-优化预览.html)　·　[原版](键盘上的小世界.html)　·　[八岛点灯册](八岛点灯册.html)
+
+点开文件，在右上角选 **Download raw file**，下载后双击即可。两版游戏都能独立运行。想从离线点灯册里点「去送信」，请把点灯册和优化版放在同一个文件夹，保留原文件名。
+
+[45 秒实机短片](https://github.com/zhangchuancheng/keycap-post/raw/refs/heads/main/键帽邮局-实机漫游.mp4)　·　[互动相册《八岛来信》](docs/八岛壁纸/八岛来信.html)　·　[八张 4K 原图](docs/八岛壁纸/)
 
 ![海盐湾的早晨，邮差站在键帽上，鼠标船靠了岸](docs/海盐湾.jpg)
 
 ## 第一趟邮路
 
-只需下载 **键盘上的小世界.html**，在桌面浏览器里打开。游戏、中文标题字体、场景和音乐都在这一个文件里。无需安装依赖、启动服务器或登录账号。
+点上方的在线入口，或在浏览器里打开下载好的 HTML。无需安装依赖或登录账号。
 
 1. 按 **Enter** 或点「出发送信」。小邮差从 F 出发，亮边是这一步能落脚的地方。
 2. 按屏幕上方的顺序把信送到红色信箱。想多拿一枚邮票，就在抵达最后一个信箱之前去趟金色邮票所在的键。
 3. 卡住时按 **/** 看下一步，按 **Backspace** 退一步，按 **Delete** 从头再来。拿着邮票用最少的步数走完，会多一座奖杯。
 
 <details>
-<summary>看第一关的一条满分走法</summary>
+<summary>看第一关的两条满分走法</summary>
 
-从 F 依次按 **T → Y → H → J**。第二步在 Y 拿邮票，第四步在 J 送信。按逗号打开航线册，点已送达关卡旁的书本可以重读回信、看回放。
+从 F 依次按 **T → Y → H → J** 或 **T → Y → U → J**。两条路都在第二步拿到邮票，第四步把信送到 J。按逗号打开航线册，点已送达关卡旁的书本可以重读回信、看回放。
 
 </details>
 
 后面的岛上有一次性的玻璃桥、顺风键、通电桥、双向漩涡和交替升降的键。遇到能滑翔的邮路，按空格选择第二圈落点，每趟只有一次机会。24 条邮路全部送达后，可以在航线册打开「桌边来信」。
+
+## 优化版多了什么
+
+- **八岛灯会**　首页点「点灯」或按 **Shift + L** 切换夜景。用 **← / →** 换岛，或在点灯册拖动滑杆，对照同一座岛点灯前后的样子。
+- **纸飞机引路**　按一次 **/** 看下一步，按两次让纸飞机一路带你走，再按一次关闭。绕路或撤销后，它会从你现在的位置重新找路。
+- **单手送信**　用方向键选落点，按 **Enter** 起跳。也可以直接敲字母键，手机竖屏时点画面下方的大键。
+- **画面与性能**　优化了切换岛屿时的场景加载。开启「减少动态效果」后，画面静止时会暂停重复绘制。
 
 ## 只想逛逛
 
@@ -53,6 +68,7 @@
 
 ## 存档与画质
 
+- 原版和优化版分别保存进度。想从原版接着玩，先在原版「设置」里导出 JSON，再到优化版导入。在线版也可以这样接着玩离线存档。
 - 设置里有 3D 高清、标准、省电和平面插画。没有 WebGL 2 时会自动切到插画，主线、航行和音乐仍能玩。
 - 进度保存在当前浏览器。移动文件、换浏览器或清理站点数据前，先在设置里导出 JSON。换设备后可以手动导入，确认导入会替换当前进度。
 - 本地文件的存储行为取决于浏览器，参见 [MDN 的 localStorage 说明](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)。如果提示无法自动保存，请在退出前导出。
@@ -76,8 +92,14 @@ npm run lint
 npm test
 npm run build
 npm run album
+npm run test:optimized
+npm run build:optimized
+npm run album:optimized
+npm run pages
 ```
 
+- [原版源码](src/)和[首次发布的快照](https://github.com/zhangchuancheng/keycap-post/tree/a800220ff8356e441f3a1e1630f39632aef1016a)均保留。优化版在构建和测试时加载 [optimized/overlay](optimized/overlay/) 下的同名文件，其余模块与原版共用。
+- `npm run pages` 核对两版游戏和点灯册，生成本地静态站点 `.work/pages/`。GitHub Pages 从 `gh-pages` 分支根目录发布，首页是优化版，`original/` 是原版，`album/` 是点灯册。
 - [创作手记与参考资料](docs/创作手记.md) 讲了键盘怎么变成地图，鼠标怎么变成船。
 - [构建和检查](docs/构建和检查.md) 介绍代码分区、场景重拍和离线验收方式。
 - 游戏采用 [Three.js](https://threejs.org/)，构建使用 [esbuild](https://esbuild.github.io/)。标题和拉丁字母使用 [站酷快乐体](https://fonts.google.com/specimen/ZCOOL+KuaiLe) 和 [Nunito](https://fonts.google.com/specimen/Nunito)。相应的第三方许可保留在生成的 HTML 文件中。
